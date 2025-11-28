@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letago</title>
+    <meta name="description" content="Comprehensive cleaning solutions including home cleaning, office cleaning, post-construction cleaning, move-in/out cleaning, and deep cleaning services.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- favicon -->
+    <link rel="icon" href="assets/image2.jpg" type="image/svg+xml">
+    <link rel="shortcut icon" href="assets/image2.jpg">
+</head>
+<body>
+    <header id="main-header"></header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <!-- hero image: services (office cleaning) -->
+            <picture class="hero-picture">
+                <img src="assets/image2.jpg" alt="Office workspace cleaned and ready" class="hero-image" loading="eager" decoding="async">
+            </picture>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-text animate-fade-in-up">
+                    <h1>Our Services</h1>
+                    <p class="hero-subtitle">Comprehensive cleaning solutions tailored to your needs. From routine home cleaning to deep office sanitation, we provide a wide range of services designed to keep your spaces spotless, healthy, and inviting. Our expert team uses eco-friendly products and modern techniques to deliver consistent, high-quality results every time.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Overview Cards -->
+        <section id="services-overview" class="section">
+            <div class="container">
+                <div class="services-grid-large">
+                    <!-- Services will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Detail (hidden by default) -->
+        <section id="service-detail" class="section" style="display: none;">
+            <div class="container">
+                <div class="back-link">
+                    <a href="services.html" class="btn btn-ghost">← Back to All Services</a>
+                </div>
+
+                <div class="content-narrow">
+                    <div id="service-header" class="service-detail-header animate-fade-in"></div>
+                    <p id="service-full-desc" class="text-lg text-muted animate-fade-in-up"></p>
+
+                    <div class="service-details-grid">
+                        <div class="service-details-card animate-fade-in-up">
+                            <h3>What's Included</h3>
+                            <ul id="service-included" class="service-list"></ul>
+                        </div>
+
+                        <div class="service-details-card animate-fade-in-up">
+                            <h3>Tools & Products</h3>
+                            <ul id="service-tools" class="service-list"></ul>
+                            <div class="service-pricing">
+                                <h4>Pricing</h4>
+                                <p id="service-price" class="price-text"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Before / After gallery -->
+                    <div id="service-gallery" class="section animate-fade-in-up" style="display: none;">
+                        <h3>Before & After Gallery</h3>
+                        <p class="text-muted">See real results from our work — tap or click a card to switch between before and after.</p>
+                        <div class="before-after-gallery" id="before-after-gallery">
+                            <!-- cards inserted from template matching the service (templates present in this file so you can edit image URLs here) -->
+                        </div>
+
+                        <!-- Gallery templates: update image URLs here directly if you want to change before/after images -->
+                        <template id="gallery-home-cleaning">
+                            <div class="ba-card" data-before="assets/img6" data-after="assets/image6.jpg">
+                                <div class="ba-image-wrap"><img class="ba-img" src="assets/img1.jpg" alt="Home Cleaning — before 1" loading="lazy" decoding="async"></div>
+                                <div class="ba-meta"><button class="ba-toggle">Show After</button></div>
+                            </div>
+                        </template>
+
+                        <template id="gallery-post-construction">
+                            <div class="ba-card" data-before="assets/post-construction-before-1.svg" data-after="assets/post-construction-after-1.svg">
+                                <div class="ba-image-wrap"><img class="ba-img" src="assets/post-construction-before-1.svg" alt="Post-Construction — before 1" loading="lazy" decoding="async"></div>
+                                <div class="ba-meta"><button class="ba-toggle">Show After</button></div>
+                            </div>
+                        </template>
+
+                        <template id="gallery-move-in-out">
+                            <div class="ba-card" data-before="assets/move-in-out-before-1.svg" data-after="assets/move-in-out-after-1.svg">
+                                <div class="ba-image-wrap"><img class="ba-img" src="assets/move-in-out-before-1.svg" alt="Move-In/Out — before 1" loading="lazy" decoding="async"></div>
+                                <div class="ba-meta"><button class="ba-toggle">Show After</button></div>
+                            </div>
+                        </template>
+
+                        <template id="gallery-deep-cleaning">
+                            <div class="ba-card" data-before="assets/deep-cleaning-before-1.svg" data-after="assets/deep-cleaning-after-1.svg">
+                                <div class="ba-image-wrap"><img class="ba-img" src="assets/deep-cleaning-before-1.svg" alt="Deep Cleaning — before 1" loading="lazy" decoding="async"></div>
+                                <div class="ba-meta"><button class="ba-toggle">Show After</button></div>
+                            </div>
+                        </template>
+                        <template id="gallery-office-cleaning">
+                            <div class="ba-card" data-before="assets/office-cleaning-before-1.svg" data-after="assets/office-cleaning-after-1.svg">
+                                <div class="ba-image-wrap"><img class="ba-img" src="assets/office-cleaning-before-1.svg" alt="Office Cleaning — before 1" loading="lazy" decoding="async"></div>
+                                <div class="ba-meta"><button class="ba-toggle">Show After</button></div>
+                            </div>
+                        </template>
+                        </div>
+                    </div>
+
+                    <div class="section-cta animate-fade-in">
+                        <a href="booking.html" class="btn btn-primary btn-lg">Book This Service</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section (shown when no service selected) -->
+        <section id="services-cta" class="section bg-muted">
+            <div class="container">
+                <div class="content-narrow text-center">
+                    <h2>Not Sure Which Service You Need?</h2>
+                    <p class="text-lg text-muted">Contact us for a free consultation. We'll help you determine the best cleaning solution for your needs.</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+                        <a href="booking.html" class="btn btn-outline btn-lg">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer"></footer>
+    <script src="script.js"></script>
+    <script src="services.js"></script>
+</body>
+</html>

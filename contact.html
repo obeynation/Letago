@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letago</title>
+    <meta name="description" content="Get in touch with Letago. Contact us for questions, consultations, or support. We're here to help.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- favicon -->
+    <link rel="icon" href="assets/image2.jpg" type="image/svg+xml">
+    <link rel="shortcut icon" href="assets/image2.jpg">
+</head>
+<body>
+    <header id="main-header"></header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section hero-small">
+            <!-- hero image: office cleaning (contact) -->
+            <picture class="hero-picture">
+                <img src="assets/image4.jpg" alt="Office space freshly cleaned" class="hero-image" loading="eager" decoding="async">
+            </picture>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-text animate-fade-in-up">
+                    <h1>Contact Us</h1>
+                    <p class="hero-subtitle">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible. Whether it’s about our services, pricing, or scheduling, our team is here to provide the answers you need quickly and clearly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info & Form -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <div class="contact-card animate-fade-in">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Address</h3>
+                                <p class="text-muted">16  high street<br>Skelmersdale Lancashire<br>United States</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card animate-fade-in">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p class="text-muted">Main:  +447799 349723</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card animate-fade-in">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Email</h3>
+                                <p class="text-muted">Letago@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card animate-fade-in">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>WhatsApp</h3>
+                                <p class="text-muted">Chat with us on WhatsApp</p>
+                                <a href="https://wa.me/+447448595772" target="_blank" rel="noopener noreferrer" class="btn-link">Start Chat →</a>
+                            </div>
+                        </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <div id="contact-form-container" class="form-card animate-fade-in">
+                            <h2>Send Us a Message</h2>
+                            <form id="contact-form">
+
+                                <div id="contact-status" style="display:none; margin-bottom:10px; color: hsl(205, 70%, 55%);"></div>
+
+                                <input type="hidden" name="access_key" value="c5ccd4eb-509e-4e4b-a50c-567bbc9da73f">
+                                <input type="hidden" name="botcheck" value="">
+
+                                <div class="form-group">
+                                    <label for="name">Name </label>
+                                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="contact-email">Email </label>
+                                        <input type="email" id="contact-email" name="email" placeholder="your@email.com" required>
+                                        <span class="error-message"></span>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="contact-phone">Phone </label>
+                                        <input type="tel" id="contact-phone" name="phone" placeholder="(555) 123-4567" required>
+                                        <span class="error-message"></span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message </label>
+                                    <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-lg btn-full">Send Message</button>
+                            </form>
+                        </div>
+
+                        <div id="contact-success" class="form-card text-center" style="display: none;">
+                            <div class="success-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p class="text-muted">Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                            <button id="send-another" class="btn btn-primary">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+const contactForm = document.getElementById('contact-form');
+const contactStatus = document.getElementById('contact-status');
+
+contactForm.addEventListener('submit', async (e) => {
+  e.preventDefault(); // prevent page reload
+
+  contactStatus.style.display = 'block';
+  contactStatus.style.color = 'blue';
+  contactStatus.textContent = 'Sending...';
+
+  const data = new FormData(contactForm);
+
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: data
+    });
+
+    const json = await res.json();
+
+    if (json.success) {
+      contactStatus.style.color = 'green';
+      contactStatus.textContent = '✅ Message sent successfully!';
+      contactForm.reset();
+    } else {
+      contactStatus.style.color = 'red';
+      contactStatus.textContent = '❌ Error: ' + (json.message || 'Something went wrong.');
+    }
+  } catch (err) {
+    contactStatus.style.color = 'red';
+    contactStatus.textContent = '❌ Network error. Please try again later.';
+    console.error(err);
+  }
+});
+</script>
+
+
+        <!-- Map Section -->
+        <section class="section bg-muted">
+            <div class="container">
+                <h2 class="text-center">Find Us Here</h2>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1841284661827!2d-73.98823492346747!3d40.75797603522555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="SparkleClean Location"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer"></footer>
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letago</title>
+    <meta name="description" content="Book your professional cleaning service with Letago. Easy online booking with flexible scheduling options.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- favicon -->
+    <link rel="icon" href="assests/image2.jpg" type="image/svg+xml">
+    <link rel="shortcut icon" href="assets/image2.jpg">
+</head>
+<body>
+    <header id="main-header"></header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section hero-small">
+            <!-- hero image: home cleaning (for booking) -->
+            <picture class="hero-picture">
+                <img src="assets/image3.jpg" alt="Home cleaning crew finishing a job" class="hero-image" loading="eager" decoding="async">
+            </picture>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-text animate-fade-in-up">
+                    <h1>Book Your Service</h1>
+                    <p class="hero-subtitle">Fill out the form below and we'll get back to you shortly. Whether you’re scheduling a one-time cleaning or setting up a recurring service, our team is ready to accommodate your needs quickly and efficiently.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Cards (booking) -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header animate-fade-in">
+                    <h2>Popular Services & Pricing</h2>
+                    <p class="text-lg text-muted">Choose a service, see what tools we use, and book quickly.</p>
+                </div>
+
+                <div id="booking-services" class="booking-services-grid animate-fade-in-up">
+                    <!-- static service cards — images and text listed here so you can edit each image directly in the HTML -->
+                    <article class="booking-card animate-fade-in-up" data-service="Home Cleaning">
+                        <div class="card-media"><img src="assets/minh-pham-OtXADkUh3-I-unsplash.jpg" alt="Home Cleaning" loading="lazy" decoding="async"><div class="price-badge">Custom</div></div>
+                        <div class="card-body">
+                            <h4>Home Cleaning</h4>
+                            <p class="card-desc">Regular maintenance and deep cleaning for your home.</p>
+                            <ul class="card-tools"><li>HEPA vacuums</li><li>Eco-friendly products</li><li>Microfiber cloths</li><li>Detailing tools</li></ul>
+                            <div class="card-actions"><button class="btn btn-primary btn-sm card-book">Book</button><a href="services.html?service=home-cleaning" class="btn btn-ghost btn-sm">Learn More</a></div>
+                        </div>
+                    </article>
+
+                    <article class="booking-card animate-fade-in-up" data-service="Office Cleaning" style="animation-delay:0.06s">
+                        <div class="card-media"><img src="assets/nastuh-abootalebi-eHD8Y1Znfpk-unsplash.jpg" alt="Office Cleaning" loading="lazy" decoding="async"><div class="price-badge">Custom</div></div>
+                        <div class="card-body">
+                            <h4>Office Cleaning</h4>
+                            <p class="card-desc">Maintaining a productive and sanitary workspace for teams large and small.</p>
+                            <ul class="card-tools"><li>Commercial vacuums</li><li>Disinfectants</li><li>Floor care</li><li>Trash & recycling</li></ul>
+                            <div class="card-actions"><button class="btn btn-primary btn-sm card-book">Book</button><a href="services.html?service=office-cleaning" class="btn btn-ghost btn-sm">Learn More</a></div>
+                        </div>
+                    </article>
+
+                    <article class="booking-card animate-fade-in-up" data-service="Post-Construction Cleaning" style="animation-delay:0.12s">
+                        <div class="card-media"><img src="assets/jorgen-haland-YXxr_oskk3E-unsplash.jpg" alt="Post-Construction Cleaning" loading="lazy" decoding="async"><div class="price-badge">Custom</div></div>
+                        <div class="card-body">
+                            <h4>Post-Construction</h4>
+                            <p class="card-desc">Heavy-duty cleaning for newly built or renovated spaces.</p>
+                            <ul class="card-tools"><li>Heavy-duty vacuums</li><li>Floor polish</li><li>Debris removal</li><li>Detailing</li></ul>
+                            <div class="card-actions"><button class="btn btn-primary btn-sm card-book">Book</button><a href="services.html?service=post-construction" class="btn btn-ghost btn-sm">Learn More</a></div>
+                        </div>
+                    </article>
+
+                    <article class="booking-card animate-fade-in-up" data-service="Move-In/Move-Out Cleaning" style="animation-delay:0.18s">
+                        <div class="card-media"><img src="assets/vitaly-gariev-wS40ELZROLE-unsplash.jpg" alt="Move-In/Move-Out Cleaning" loading="lazy" decoding="async"><div class="price-badge">Custom</div></div>
+                        <div class="card-body">
+                            <h4>Move-In/Move-Out</h4>
+                            <p class="card-desc">Comprehensive service to prepare properties for new occupants.</p>
+                            <ul class="card-tools"><li>Deep cleaning</li><li>Cabinet/Drawer cleaning</li><li>Appliance interiors</li><li>Final inspection</li></ul>
+                            <div class="card-actions"><button class="btn btn-primary btn-sm card-book">Book</button><a href="services.html?service=move-in-out" class="btn btn-ghost btn-sm">Learn More</a></div>
+                        </div>
+                    </article>
+
+                    <article class="booking-card animate-fade-in-up" data-service="Deep Cleaning" style="animation-delay:0.24s">
+                        <div class="card-media"><img src="assets/wat2.jpg" alt="Deep Cleaning" loading="lazy" decoding="async"><div class="price-badge">Custom</div></div>
+                        <div class="card-body">
+                            <h4>Deep Cleaning</h4>
+                            <p class="card-desc">Intensive cleaning for high-traffic and neglected spaces.</p>
+                            <ul class="card-tools"><li>Steam cleaning</li><li>Grout & tile</li><li>Appliance interiors</li><li>Detailing tools</li></ul>
+                            <div class="card-actions"><button class="btn btn-primary btn-sm card-book">Book</button><a href="services.html?service=deep-cleaning" class="btn btn-ghost btn-sm">Learn More</a></div>
+                        </div>
+                    </article>
+            </div>
+        </section>
+
+        <!-- Booking Form -->
+        <section class="section">
+            <div class="container">
+                <div class="form-container">
+                    <!-- Booking Form -->
+                    <div id="booking-form-container" class="form-card animate-fade-in">
+                        <form id="booking-form" class="booking-form" action="https://api.web3forms.com/submit" method="POST">
+
+                            <input type="hidden" name="access_key" value="c5ccd4eb-509e-4e4b-a50c-567bbc9da73f">
+                            <input type="hidden" name="botcheck" value="">
+                            
+                            <div id="booking-status" style="display:none; margin-top:10px; color: hsl(205, 70%, 55%);"></div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name </label>
+                                    <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email </label>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                    <span class="error-message"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number </label>
+                                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Select Service </label>
+                                <select id="service" name="service" required>
+                                    <option value="">Choose a service</option>
+                                    <option value="Home Cleaning">Home Cleaning</option>
+                                    <option value="Office Cleaning">Office Cleaning</option>
+                                    <option value="Post-Construction Cleaning">Post-Construction Cleaning</option>
+                                    <option value="Move-In/Move-Out Cleaning">Move-In/Move-Out Cleaning</option>
+                                    <option value="Deep Cleaning">Deep Cleaning</option>
+                                </select>
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Preferred Date</label>
+                                    <input type="date" id="date" name="date" required>
+                                    <span class="error-message"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="time">Preferred Time </label>
+                                    <select id="time" name="time" required>
+                                        <option value="">Select time</option>
+                                        <option value="8:00 AM">8:00 AM</option>
+                                        <option value="9:00 AM">9:00 AM</option>
+                                        <option value="10:00 AM">10:00 AM</option>
+                                        <option value="11:00 AM">11:00 AM</option>
+                                        <option value="12:00 PM">12:00 PM</option>
+                                        <option value="1:00 PM">1:00 PM</option>
+                                        <option value="2:00 PM">2:00 PM</option>
+                                        <option value="3:00 PM">3:00 PM</option>
+                                        <option value="4:00 PM">4:00 PM</option>
+                                        <option value="5:00 PM">5:00 PM</option>
+                                    </select>
+                                    <span class="error-message"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="address">Service Address </label>
+                                <input type="text" id="address" name="address" placeholder="123 Main St, City, State 12345" required>
+                                <span class="error-message"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg btn-full">Submit Booking Request</button>
+                        </form>
+                    </div>
+
+<script>
+const bookingForm = document.getElementById('booking-form');
+const statusDiv = document.getElementById('booking-status');
+
+bookingForm.addEventListener('submit', async (e) => {
+  e.preventDefault(); // prevent page reload
+
+  statusDiv.style.display = 'block';
+  statusDiv.textContent = 'Sending...';
+
+  const data = new FormData(bookingForm);
+
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: data
+    });
+
+    const json = await res.json();
+
+    if (json.success || json.status === 'success' || json.status === 'ok') {
+      statusDiv.textContent = '✅ Booking request sent successfully!';
+      bookingForm.reset();
+    } else {
+      statusDiv.textContent = '❌ Error: ' + (json.message || 'Something went wrong.');
+    }
+  } catch (err) {
+    statusDiv.textContent = '❌ Network error. Please try again later.';
+    console.error(err);
+  }
+});
+</script>
+
+                    <!-- Success Message (hidden by default) -->
+                    <div id="booking-success" class="form-card text-center" style="display: none;">
+                        <div class="success-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h2>Booking Confirmed!</h2>
+                        <p class="text-lg text-muted">Thank you for choosing Letago. We've received your booking request and will contact you shortly to confirm your appointment details.</p>
+                        
+                        <div id="booking-summary" class="booking-summary"></div>
+                        
+                        <button id="book-another" class="btn btn-primary btn-lg">Book Another Service</button>
+                    </div>
+
+                    <!-- Additional Info -->
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Quick Response</h3>
+                            <p class="text-sm text-muted">We'll confirm within 24 hours</p>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                            </div>
+                            <h3>Flexible Scheduling</h3>
+                            <p class="text-sm text-muted">Choose the time that works for you</p>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Same-Day Service</h3>
+                            <p class="text-sm text-muted">Available for urgent requests</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer"></footer>
+    <script src="script.js"></script>
+    <!-- reuse services data on booking page to render attractive cards -->
+    <script src="services.js"></script>
+    <script src="booking.js"></script>
+</body>
+</html>
